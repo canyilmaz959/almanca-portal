@@ -1394,6 +1394,138 @@
       "tr": "Tanımak, bilmek / Üzgünüm! / Neredeyse / Her zaman",
       "cat": "Günlük Kelimeler (4. Hafta)",
       "week": 4
+    },
+    {
+      "de": "der Frühling / im Frühling",
+      "tr": "İlkbahar / İlkbaharda (März, April, Mai)",
+      "cat": "Mevsimler & Zaman Edatları (5. Hafta)",
+      "week": 5
+    },
+    {
+      "de": "der Sommer / im Sommer",
+      "tr": "Yaz / Yazın (Juni, Juli, August)",
+      "cat": "Mevsimler & Zaman Edatları (5. Hafta)",
+      "week": 5
+    },
+    {
+      "de": "der Herbst / im Herbst",
+      "tr": "Sonbahar / Sonbaharda (September, Oktober, November)",
+      "cat": "Mevsimler & Zaman Edatları (5. Hafta)",
+      "week": 5
+    },
+    {
+      "de": "der Winter / im Winter",
+      "tr": "Kış / Kışın (Dezember, Januar, Februar)",
+      "cat": "Mevsimler & Zaman Edatları (5. Hafta)",
+      "week": 5
+    },
+    {
+      "de": "von ... bis ... / ab (ab heute)",
+      "tr": "-den ... -e kadar / -den itibaren (bugünden itibaren)",
+      "cat": "Mevsimler & Zaman Edatları (5. Hafta)",
+      "week": 5
+    },
+    {
+      "de": "gehen -> ist gegangen / fahren -> ist gefahren",
+      "tr": "Gitmek / Araçla gitmek (Perfekt: sein ile)",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "kommen -> ist gekommen / laufen -> ist gelaufen",
+      "tr": "Gelmek / Koşmak, yürümek (Perfekt: sein ile)",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "aufstehen -> ist aufgestanden / bleiben -> ist geblieben",
+      "tr": "Kalkmak / Kalmak (Perfekt: sein ile)",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "sein -> ist gewesen / haben -> hat gehabt",
+      "tr": "Olmak (sein ile) / Sahip olmak (haben ile)",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "machen -> hat gemacht / kaputtmachen -> hat kaputtgemacht",
+      "tr": "Yapmak / Bozmak, kırmak",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "schreiben -> hat geschrieben / lesen -> hat gelesen",
+      "tr": "Yazmak / Okumak",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "essen -> hat gegessen / trinken -> hat getrunken",
+      "tr": "Yemek yemek / İçmek",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "gießen -> hat gegossen / schlafen -> hat geschlafen",
+      "tr": "Sulamak, dökmek / Uyumak",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "sehen -> hat gesehen / zuhören -> hat zugehört",
+      "tr": "Görmek / Dinlemek (ayrılabilen)",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "sagen -> hat gesagt / fragen -> hat gefragt / schenken -> hat geschenkt",
+      "tr": "Söylemek / Sormak / Hediye etmek",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "malen -> hat gemalt / tanzen -> hat getanzt / spielen -> hat gespielt",
+      "tr": "Boyamak, resim yapmak / Dans etmek / Oynamak",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "besuchen -> hat besucht / verstehen -> hat verstanden",
+      "tr": "Ziyaret etmek, kursa gitmek / Anlamak (ge- almaz)",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "bestellen -> hat bestellt / bekommen -> hat bekommen / bestehen -> hat bestanden",
+      "tr": "Sipariş vermek / Almak, elde etmek / Sınavı geçmek (ge- almaz)",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "erledigen -> hat erledigt / erleben -> hat erlebt / verlieren -> hat verloren",
+      "tr": "Halletmek / Deneyimlemek / Kaybetmek (ge- almaz)",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "zerlegen -> hat zerlegt / entscheiden -> hat entschieden / gewinnen -> hat gewonnen",
+      "tr": "Sökmek, ayırmak / Karar vermek / Kazanmak (ge- almaz)",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "empfehlen -> hat empfohlen / empfangen -> hat empfangen",
+      "tr": "Tavsiye etmek / Karşılamak, kabul etmek (ge- almaz)",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
+    },
+    {
+      "de": "studieren -> hat studiert / operieren -> hat operiert",
+      "tr": "Üniversite okumak / Ameliyat etmek (-ieren: ge- almaz)",
+      "cat": "Perfekt Fiiller (Partizip II)",
+      "week": 5
     }
   ]
 }

@@ -1,0 +1,679 @@
+{
+  "id": 5,
+  "title": "5. Hafta: Perfekt (Geçmiş Zaman - haben / sein), Temporale Präpositionen (von...bis, ab) ve Mevsimler & Aylar",
+  "week": 5,
+  "date": "30.11.2026 - 05.12.2026",
+  "book": "Menschen A1 (Modul 2-3)",
+  "summary": {
+    "dialogs": [
+      {
+        "q": "Was hast du gestern gemacht? / Hast du Hausaufgaben gemacht?",
+        "a": "Ich habe Fußball gespielt und wir haben Hausaufgaben gemacht.",
+        "tr": "Dün ne yaptın? / Ödev yaptın mı? (Hareket/yer değiştirme olmadığı için yardımcı fiil 'haben' + sonda Partizip II)"
+      },
+      {
+        "q": "Wohin seid ihr gefahren? / Wann bist du aufgestanden?",
+        "a": "Wir sind ins Kino gegangen. Sie ist mit dem Auto gefahren. Ich bin um 7 Uhr aufgestanden.",
+        "tr": "Nereye gittiniz? / Saat kaçta kalktın? (Yer değiştirme veya durum değişikliği bildiren fiillerde yardımcı fiil 'sein' kullanılır!)"
+      },
+      {
+        "q": "Wann hast du deine Blume gegossen? / Was ist passiert?",
+        "a": "Ich habe sie gestern gegossen. — Sie hat ihr Handy kaputtgemacht.",
+        "tr": "Çiçeğini ne zaman suladın? / Ne oldu? (gießen -> gegossen | kaputtmachen -> kaputtgemacht)"
+      },
+      {
+        "q": "Von wann bis wann hast du Deutschkurs? / Ab wann bist du frei?",
+        "a": "Ich habe von 8 Uhr bis 12 Uhr (von Montag bis Freitag) Kurs. Ab heute / Ab 10:00 Uhr bin ich frei.",
+        "tr": "Saat kaçtan kaça kadar kursun var? / Ne zamandan itibaren boşsun? (von...bis = -den...-e kadar | ab = -den itibaren)"
+      },
+      {
+        "q": "Was machst du gern im Winter und im Sommer?",
+        "a": "Im Winter fahre ich gern Ski und trinke Tee. Im Sommer schwimme ich gern im Meer und esse Eis.",
+        "tr": "Kışın ve yazın ne yapmayı seversin? (Tüm mevsimlerde ve aylarda 'in + dem = im' edatı kullanılır!)"
+      },
+      {
+        "q": "Was machst du gern im Frühling und im Herbst?",
+        "a": "Im Frühling gehe ich gern im Park spazieren. Im Herbst lese ich gern Bücher zu Hause.",
+        "tr": "İlkbaharda ve sonbaharda ne yapmayı seversin? (im Frühling = ilkbaharda, im Herbst = sonbaharda)"
+      },
+      {
+        "q": "Hast du die Prüfung bestanden? / Was hat er empfohlen?",
+        "a": "Ja, ich habe die Prüfung bestanden und ein Buch gewonnen! Er hat einen Film empfohlen.",
+        "tr": "Sınavı geçtin mi? / O ne tavsiye etti? (be-, ver-, er-, zer-, ent-, emp-, ge- ön ekli fiiller 'ge-' ALMAZ!)"
+      }
+    ],
+    "grammar_topics": [
+      {
+        "title": "1. Perfekt (Konuşma Dilinde Geçmiş Zaman): 'haben' mi, 'sein' mi?",
+        "content": "• Perfekt Formülü: Özne (1) + Yardımcı Fiil 'haben' veya 'sein' (2. sırada çekimli) + ... + Partizip II (Cümlenin EN SONUNDA)!\n• Ne Zaman 'sein' Kullanılır? (İki şarttan biri varsa):\n  1) A noktasından B noktasına yer değiştirme / hareket (Bewegung): gehen (gegangen), fahren (gefahren), kommen (gekommen), laufen (gelaufen), fliegen (geflogen), reisen (gereist), wandern (gewandert), schwimmen (geschwommen).\n  2) Durum değişikliği (Zustandsänderung) ve 3 özel fiil: aufstehen (aufgestanden), einschlafen (eingeschlafen), aufwachen (aufgewacht) + sein (gewesen), bleiben (geblieben), passieren (passiert).\n• Ne Zaman 'haben' Kullanılır?\n  - Geriye kalan tüm fiiller (nesne alanlar ve yer değiştirmeyenler): machen (gemacht), essen (gegessen), trinken (getrunken), schreiben (geschrieben), lesen (gelesen), sehen (gesehen), spielen (gespielt), kaufen (gekauft), schlafen (geschlafen), haben (gehabt)."
+      },
+      {
+        "title": "2. Partizip II Oluşturma Kuralları (Düzenli, Düzensiz, Ayrılabilen & Ayrılamayan)",
+        "content": "• 1) Düzenli Fiiller (ge + kök + t / et): machen -> gemacht | sagen -> gesagt | malen -> gemalt | fragen -> gefragt | schenken -> geschenkt | tanzen -> getanzt | spielen -> gespielt | arbeiten -> gearbeitet | antworten -> geantwortet.\n• 2) Düzensiz Fiiller (ge + değişen kök + en): sehen -> gesehen | lesen -> gelesen | schlafen -> geschlafen | fahren -> gefahren | kommen -> gekommen | laufen -> gelaufen | bleiben -> geblieben | schreiben -> geschrieben | trinken -> getrunken | essen -> gegessen | gehen -> gegangen | gießen -> gegossen | sein -> gewesen.\n• 3) Ayrılabilen Fiiller (Trennbare Verben -> Ön ek + ge + fiil): 'ge-' ön ek ile kök ARASINA girer! -> aufstehen -> aufgestanden | aufmachen -> aufgemacht | zuhören -> zugehört | einkaufen -> eingekauft | mitkommen -> mitgekommen | kaputtmachen -> kaputtgemacht.\n• 4) Ayrılamayan Fiiller (Untrennbare Verben) & '-ieren' ile Bitenler:\n  - Başında be-, ver-, er-, zer-, ent-, emp-, ge- olan fiiller ile sonu '-ieren' ile biten fiiller KESİNLİKLE 'ge-' ALMAZ!\n  - bestellen -> bestellt | bekommen -> bekommen | bestehen -> bestanden | besuchen -> besucht | verstehen -> verstanden | erledigen -> erledigt | erleben -> erlebt | verlieren -> verloren | zerlegen -> zerlegt | entscheiden -> entschieden | empfehlen -> empfohlen | empfangen -> empfangen | gewinnen -> gewonnen | studieren -> studiert | operieren -> operiert | telefonieren -> telefoniert."
+      },
+      {
+        "title": "3. Zaman Edatları (Temporale Präpositionen): 'von ... bis' ve 'ab'",
+        "content": "• von ... bis ... (-den / -dan ... -e / -a kadar): Bir zaman aralığının başlangıcını ve bitişini belirtir.\n  - Saatlerde: 'Ich arbeite von 8 Uhr bis 12 Uhr.' (Saat 8'den 12'ye kadar çalışıyorum.)\n  - Günlerde: 'Der Kurs ist von Montag bis Freitag.' (Kurs Pazartesi'den Cuma'ya kadar.)\n  - Aylarda: 'Von Juni bis August haben wir Sommerferien.' (Haziran'dan Ağustos'a kadar yaz tatilimiz var.)\n• ab (-den / -dan itibaren): Bir başlangıç noktasını belirtir, bitiş açık uçludur.\n  - 'Ab heute lerne ich jeden Tag Deutsch.' (Bugünden itibaren her gün Almanca öğreniyorum.)\n  - 'Ab 10:00 Uhr bin ich zu Hause.' (Saat 10:00'dan itibaren evdeyim.)\n  - 'Ab Montag beginnt die neue Woche.' (Pazartesi'den itibaren yeni hafta başlıyor.)"
+      },
+      {
+        "title": "4. Mevsimler (Die Jahreszeiten), Aylar (Die Monate) ve Sevilen Aktiviteler",
+        "content": "• 4 Mevsim (TÜM mevsimlerin artikeli 'der'dir ve 'in + dem = im' edatı ile kullanılır!):\n  - der Frühling -> im Frühling (İlkbaharda): März, April, Mai\n  - der Sommer -> im Sommer (Yazın): Juni, Juli, August\n  - der Herbst -> im Herbst (Sonbaharda): September, Oktober, November\n  - der Winter -> im Winter (Kışın): Dezember, Januar, Februar\n• 'gern' ile Örnek Cümle Kalıpları (Özne + Çekimli Fiil + gern + Mevsim/Ay):\n  - 'Im Winter fahre ich gern Ski und spiele im Schnee.' (Kışın kayak yapmayı ve karda oynamayı severim.)\n  - 'Im Sommer schwimme ich gern im Meer und esse Eis.' (Yazın denizde yüzmeyi ve dondurma yemeyi severim.)\n  - 'Im Frühling fahre ich gern Rad und mache Picknick.' (İlkbaharda bisiklet sürmeyi ve piknik yapmayı severim.)\n  - 'Im Herbst gehe ich gern spazieren und trinke heißen Tee.' (Sonbaharda yürüyüşe çıkmayı ve sıcak çay içmeyi severim.)"
+      }
+    ],
+    "pronouns": [
+      { "de": "Perfekt + haben", "tr": "Ich habe Pizza gegessen.", "poss": "Hareket/yer değişimi YOK", "note": "machen, lesen, sehen, trinken, spielen, haben" },
+      { "de": "Perfekt + sein", "tr": "Wir sind ins Kino gegangen.", "poss": "Yer veya durum değişimi VAR", "note": "gehen, fahren, kommen, laufen, aufstehen, sein, bleiben" },
+      { "de": "Trennbar (Ayrılabilen)", "tr": "aufmachen -> aufgemacht", "poss": "zuhören -> zugehört", "note": "'ge-' ön ek ile kök ARASINA girer!" },
+      { "de": "Untrennbar + -ieren", "tr": "verstehen -> verstanden", "poss": "studieren -> studiert", "note": "be-, ver-, er-, zer-, ent-, emp-, ge- ve -ieren 'ge-' ALMAZ!" },
+      { "de": "von ... bis ... / ab", "tr": "von 8 Uhr bis 12 Uhr", "poss": "ab heute / ab 10:00 Uhr", "note": "-den...-e kadar / -den itibaren" },
+      { "de": "Die Jahreszeiten (im)", "tr": "im Frühling, im Sommer", "poss": "im Herbst, im Winter", "note": "Tüm mevsimler 'der'dir ve 'im' alır" }
+    ],
+    "numbers": [
+      { "num": "machen -> gemacht", "de": "haben | yapmak (Wir haben Hausaufgaben gemacht.)" },
+      { "num": "sehen -> gesehen", "de": "haben | görmek (Hast du den Film gesehen?)" },
+      { "num": "lesen -> gelesen", "de": "haben | okumak (Ich habe ein Buch gelesen.)" },
+      { "num": "schreiben -> geschrieben", "de": "haben | yazmak (Can hat einen Brief geschrieben.)" },
+      { "num": "essen -> gegessen", "de": "haben | yemek (Ich habe Pizza gegessen.)" },
+      { "num": "trinken -> getrunken", "de": "haben | içmek (Er hat Wasser getrunken.)" },
+      { "num": "gießen -> gegossen", "de": "haben | sulamak (Wann hast du die Blume gegossen?)" },
+      { "num": "tanzen -> getanzt", "de": "haben | dans etmek (Wir haben mit ihr getanzt.)" },
+      { "num": "spielen -> gespielt", "de": "haben | oynamak (Ich habe Fußball gespielt.)" },
+      { "num": "gehen -> gegangen", "de": "sein ⚠️ | gitmek (Wir sind ins Kino gegangen.)" },
+      { "num": "fahren -> gefahren", "de": "sein ⚠️ | araçla gitmek (Sie ist mit dem Auto gefahren.)" },
+      { "num": "kommen -> gekommen", "de": "sein ⚠️ | gelmek (Er ist spät gekommen.)" },
+      { "num": "laufen -> gelaufen", "de": "sein ⚠️ | koşmak / yürümek (Wir sind im Park gelaufen.)" },
+      { "num": "aufstehen -> aufgestanden", "de": "sein ⚠️ | kalkmak (Ich bin um 7 Uhr aufgestanden.)" },
+      { "num": "sein -> gewesen", "de": "sein ⚠️ | olmak (Ich bin in Bursa gewesen.)" },
+      { "num": "bleiben -> geblieben", "de": "sein ⚠️ | kalmak (Er ist zu Hause geblieben.)" },
+      { "num": "besuchen -> besucht", "de": "haben (ge- yok!) | ziyaret etmek / kursa gitmek" },
+      { "num": "verstehen -> verstanden", "de": "haben (ge- yok!) | anlamak" },
+      { "num": "bestellen -> bestellt", "de": "haben (ge- yok!) | sipariş vermek" },
+      { "num": "bekommen -> bekommen", "de": "haben (ge- yok!) | almak / elde etmek" },
+      { "num": "bestehen -> bestanden", "de": "haben (ge- yok!) | sınavı geçmek / başarmak" },
+      { "num": "erledigen -> erledigt", "de": "haben (ge- yok!) | halletmek / görevi yerine getirmek" },
+      { "num": "erleben -> erlebt", "de": "haben (ge- yok!) | deneyimlemek / yaşamak" },
+      { "num": "verlieren -> verloren", "de": "haben (ge- yok!) | kaybetmek" },
+      { "num": "zerlegen -> zerlegt", "de": "haben (ge- yok!) | sökmek / parçalara ayırmak" },
+      { "num": "entscheiden -> entschieden", "de": "haben (ge- yok!) | karar vermek" },
+      { "num": "empfehlen -> empfohlen", "de": "haben (ge- yok!) | tavsiye etmek" },
+      { "num": "empfangen -> empfangen", "de": "haben (ge- yok!) | karşılamak / kabul etmek" },
+      { "num": "gewinnen -> gewonnen", "de": "haben (ge- yok!) | kazanmak" },
+      { "num": "studieren -> studiert", "de": "haben (ge- yok!) | üniversite okumak / eğitim almak" }
+    ],
+    "notes": [
+      "Defter Düzeltmesi (#1 - Terim Ayrımı): 3. sayfadaki 'zuhören -> zugehört' ve 'aufmachen -> aufgemacht' örnekleri 'Trennbare Verben' (Ayrılabilen Fiiller) kuralıdır; bunlarda 'ge-' ön ek ile kök arasına girer. 'Untrennbare Verben' (be-, ver-, er-, zer-, ent-, emp-, ge-) ise 'ge-' hiç almaz.",
+      "Defter Düzeltmesi (#2 - İmla): 'schreiben' fiilinin Partizip II hâli 'geschreiben' değil, 'ie' ile 'geschrieben' şeklinde yazılır. 'entscheiden -> entschieden' kelimesinde 'r' harfi yoktur.",
+      "Defter Düzeltmesi (#3 - Cümleler): 'Sie hat ihr Handy kaputtgemacht.' (çift t ve -cht) | 'Ich habe Fußball gespielt.' (-ielt) | 'Wann hast du deine Blume gegossen?' (gießen = sulamak).",
+      "'besuchen' Fiilinin Özel Kullanımı: Hem bir insanı/şehri ziyaret etmek (Ich habe meine Oma besucht) hem de okul, üniversite veya kursa devam etmek (Ich habe einen Deutschkurs besucht) anlamında kullanılır.",
+      "'sein' Yardımcı Fiilinin Altın Kuralı: 'sein' (gewesen) ve 'bleiben' (geblieben) fiilleri hareket bildirmeseler bile Almancada istisna olarak her zaman 'sein' yardımcı fiiliyle çekimlenir: 'Ich bin zu Hause geblieben.'"
+    ]
+  },
+  "verbs": [
+    {
+      "name": "gehen (ist gegangen)",
+      "tr": "gitmek (yürüyerek) [Perfekt: sein]",
+      "type": "Düzensiz (Perfekt: sein)",
+      "conj": { "ich": "gehe / bin gegangen", "du": "gehst / bist gegangen", "er": "geht / ist gegangen", "wir": "gehen / sind gegangen", "ihr": "geht / seid gegangen", "sie": "gehen / sind gegangen" }
+    },
+    {
+      "name": "fahren (ist gefahren)",
+      "tr": "gitmek (araçla) / sürmek [Perfekt: sein]",
+      "type": "Düzensiz (Perfekt: sein)",
+      "conj": { "ich": "fahre / bin gefahren", "du": "fährst / bist gefahren", "er": "fährt / ist gefahren", "wir": "fahren / sind gefahren", "ihr": "fahrt / seid gefahren", "sie": "fahren / sind gefahren" }
+    },
+    {
+      "name": "kommen (ist gekommen)",
+      "tr": "gelmek [Perfekt: sein]",
+      "type": "Düzensiz (Perfekt: sein)",
+      "conj": { "ich": "komme / bin gekommen", "du": "kommst / bist gekommen", "er": "kommt / ist gekommen", "wir": "kommen / sind gekommen", "ihr": "kommt / seid gekommen", "sie": "kommen / sind gekommen" }
+    },
+    {
+      "name": "laufen (ist gelaufen)",
+      "tr": "koşmak / yürümek [Perfekt: sein]",
+      "type": "Düzensiz (Perfekt: sein)",
+      "conj": { "ich": "laufe / bin gelaufen", "du": "läufst / bist gelaufen", "er": "läuft / ist gelaufen", "wir": "laufen / sind gelaufen", "ihr": "lauft / seid gelaufen", "sie": "laufen / sind gelaufen" }
+    },
+    {
+      "name": "aufstehen (ist aufgestanden)",
+      "tr": "kalkmak [Ayrılabilen + Perfekt: sein]",
+      "type": "Düzensiz (Perfekt: sein)",
+      "conj": { "ich": "stehe auf / bin aufgestanden", "du": "stehst auf / bist aufgestanden", "er": "steht auf / ist aufgestanden", "wir": "stehen auf / sind aufgestanden", "ihr": "steht auf / seid aufgestanden", "sie": "stehen auf / sind aufgestanden" }
+    },
+    {
+      "name": "bleiben (ist geblieben)",
+      "tr": "kalmak [İstisna Perfekt: sein]",
+      "type": "Düzensiz (Perfekt: sein)",
+      "conj": { "ich": "bleibe / bin geblieben", "du": "bleibst / bist geblieben", "er": "bleibt / ist geblieben", "wir": "bleiben / sind geblieben", "ihr": "bleibt / seid geblieben", "sie": "bleiben / sind geblieben" }
+    },
+    {
+      "name": "sein (ist gewesen)",
+      "tr": "olmak [İstisna Perfekt: sein]",
+      "type": "Düzensiz (Perfekt: sein)",
+      "conj": { "ich": "bin / bin gewesen", "du": "bist / bist gewesen", "er": "ist / ist gewesen", "wir": "sind / sind gewesen", "ihr": "seid / seid gewesen", "sie": "sind / sind gewesen" }
+    },
+    {
+      "name": "schreiben (hat geschrieben)",
+      "tr": "yazmak [Perfekt: haben]",
+      "type": "Düzensiz (Perfekt: haben)",
+      "conj": { "ich": "schreibe / habe geschrieben", "du": "schreibst / hast geschrieben", "er": "schreibt / hat geschrieben", "wir": "schreiben / haben geschrieben", "ihr": "schreibt / habt geschrieben", "sie": "schreiben / haben geschrieben" }
+    },
+    {
+      "name": "lesen (hat gelesen)",
+      "tr": "okumak [Perfekt: haben]",
+      "type": "Düzensiz (Perfekt: haben)",
+      "conj": { "ich": "lese / habe gelesen", "du": "liest / hast gelesen", "er": "liest / hat gelesen", "wir": "lesen / haben gelesen", "ihr": "lest / habt gelesen", "sie": "lesen / haben gelesen" }
+    },
+    {
+      "name": "essen (hat gegessen)",
+      "tr": "yemek yemek [Perfekt: haben]",
+      "type": "Düzensiz (Perfekt: haben)",
+      "conj": { "ich": "esse / habe gegessen", "du": "isst / hast gegessen", "er": "isst / hat gegessen", "wir": "essen / haben gegessen", "ihr": "esst / habt gegessen", "sie": "essen / haben gegessen" }
+    },
+    {
+      "name": "trinken (hat getrunken)",
+      "tr": "içmek [Perfekt: haben]",
+      "type": "Düzensiz (Perfekt: haben)",
+      "conj": { "ich": "trinke / habe getrunken", "du": "trinkst / hast getrunken", "er": "trinkt / hat getrunken", "wir": "trinken / haben getrunken", "ihr": "trinkt / habt getrunken", "sie": "trinken / haben getrunken" }
+    },
+    {
+      "name": "gießen (hat gegossen)",
+      "tr": "sulamak / dökmek [Perfekt: haben]",
+      "type": "Düzensiz (Perfekt: haben)",
+      "conj": { "ich": "gieße / habe gegossen", "du": "gießt / hast gegossen", "er": "gießt / hat gegossen", "wir": "gießen / haben gegossen", "ihr": "gießt / habt gegossen", "sie": "gießen / haben gegossen" }
+    },
+    {
+      "name": "schlafen (hat geschlafen)",
+      "tr": "uyumak [Perfekt: haben]",
+      "type": "Düzensiz (Perfekt: haben)",
+      "conj": { "ich": "schlafe / habe geschlafen", "du": "schläfst / hast geschlafen", "er": "schläft / hat geschlafen", "wir": "schlafen / haben geschlafen", "ihr": "schlaft / habt geschlafen", "sie": "schlafen / haben geschlafen" }
+    },
+    {
+      "name": "sehen (hat gesehen)",
+      "tr": "görmek [Perfekt: haben]",
+      "type": "Düzensiz (Perfekt: haben)",
+      "conj": { "ich": "sehe / habe gesehen", "du": "siehst / hast gesehen", "er": "sieht / hat gesehen", "wir": "sehen / haben gesehen", "ihr": "seht / habt gesehen", "sie": "sehen / haben gesehen" }
+    },
+    {
+      "name": "machen (hat gemacht)",
+      "tr": "yapmak [Perfekt: haben]",
+      "type": "Düzenli (Perfekt: haben)",
+      "conj": { "ich": "mache / habe gemacht", "du": "machst / hast gemacht", "er": "macht / hat gemacht", "wir": "machen / haben gemacht", "ihr": "macht / habt gemacht", "sie": "machen / haben gemacht" }
+    },
+    {
+      "name": "zuhören (hat zugehört)",
+      "tr": "dinlemek [Ayrılabilen + haben]",
+      "type": "Düzenli (Ayrılabilen)",
+      "conj": { "ich": "höre zu / habe zugehört", "du": "hörst zu / hast zugehört", "er": "hört zu / hat zugehört", "wir": "hören zu / haben zugehört", "ihr": "hört zu / habt zugehört", "sie": "hören zu / haben zugehört" }
+    },
+    {
+      "name": "verstehen (hat verstanden)",
+      "tr": "anlamak [Ayrılamayan: ge- yok!]",
+      "type": "Düzensiz (Ayrılamayan)",
+      "conj": { "ich": "verstehe / habe verstanden", "du": "verstehst / hast verstanden", "er": "versteht / hat verstanden", "wir": "verstehen / haben verstanden", "ihr": "versteht / habt verstanden", "sie": "verstehen / haben verstanden" }
+    },
+    {
+      "name": "besuchen (hat besucht)",
+      "tr": "ziyaret etmek / kursa gitmek [ge- yok!]",
+      "type": "Düzenli (Ayrılamayan)",
+      "conj": { "ich": "besuche / habe besucht", "du": "besuchst / hast besucht", "er": "besucht / hat besucht", "wir": "besuchen / haben besucht", "ihr": "besucht / habt besucht", "sie": "besuchen / haben besucht" }
+    },
+    {
+      "name": "bestellen (hat bestellt)",
+      "tr": "sipariş vermek [Ayrılamayan: ge- yok!]",
+      "type": "Düzenli (Ayrılamayan)",
+      "conj": { "ich": "bestelle / habe bestellt", "du": "bestellst / hast bestellt", "er": "bestellt / hat bestellt", "wir": "bestellen / haben bestellt", "ihr": "bestellt / habt bestellt", "sie": "bestellen / haben bestellt" }
+    },
+    {
+      "name": "bekommen (hat bekommen)",
+      "tr": "almak / elde etmek [ge- yok!]",
+      "type": "Düzensiz (Ayrılamayan)",
+      "conj": { "ich": "bekomme / habe bekommen", "du": "bekommst / hast bekommen", "er": "bekommt / hat bekommen", "wir": "bekommen / haben bekommen", "ihr": "bekommt / habt bekommen", "sie": "bekommen / haben bekommen" }
+    },
+    {
+      "name": "bestehen (hat bestanden)",
+      "tr": "sınavı geçmek / başarmak [ge- yok!]",
+      "type": "Düzensiz (Ayrılamayan)",
+      "conj": { "ich": "bestehe / habe bestanden", "du": "bestehst / hast bestanden", "er": "besteht / hat bestanden", "wir": "bestehen / haben bestanden", "ihr": "besteht / habt bestanden", "sie": "bestehen / haben bestanden" }
+    },
+    {
+      "name": "erledigen (hat erledigt)",
+      "tr": "halletmek / yerine getirmek [ge- yok!]",
+      "type": "Düzenli (Ayrılamayan)",
+      "conj": { "ich": "erledige / habe erledigt", "du": "erledigst / hast erledigt", "er": "erledigt / hat erledigt", "wir": "erledigen / haben erledigt", "ihr": "erledigt / habt erledigt", "sie": "erledigen / haben erledigt" }
+    },
+    {
+      "name": "verlieren (hat verloren)",
+      "tr": "kaybetmek [Ayrılamayan: ge- yok!]",
+      "type": "Düzensiz (Ayrılamayan)",
+      "conj": { "ich": "verliere / habe verloren", "du": "verlierst / hast verloren", "er": "verliert / hat verloren", "wir": "verlieren / haben verloren", "ihr": "verliert / habt verloren", "sie": "verlieren / haben verloren" }
+    },
+    {
+      "name": "entscheiden (hat entschieden)",
+      "tr": "karar vermek [Ayrılamayan: ge- yok!]",
+      "type": "Düzensiz (Ayrılamayan)",
+      "conj": { "ich": "entscheide / habe entschieden", "du": "entscheidest / hast entschieden", "er": "entscheidet / hat entschieden", "wir": "entscheiden / haben entschieden", "ihr": "entscheidet / habt entschieden", "sie": "entscheiden / haben entschieden" }
+    },
+    {
+      "name": "empfehlen (hat empfohlen)",
+      "tr": "tavsiye etmek [Ayrılamayan: ge- yok!]",
+      "type": "Düzensiz (Ayrılamayan)",
+      "conj": { "ich": "empfehle / habe empfohlen", "du": "empfiehlst / hast empfohlen", "er": "empfiehlt / hat empfohlen", "wir": "empfehlen / haben empfohlen", "ihr": "empfehlt / habt empfohlen", "sie": "empfehlen / haben empfohlen" }
+    },
+    {
+      "name": "gewinnen (hat gewonnen)",
+      "tr": "kazanmak [Ayrılamayan: ge- yok!]",
+      "type": "Düzensiz (Ayrılamayan)",
+      "conj": { "ich": "gewinne / habe gewonnen", "du": "gewinnst / hast gewonnen", "er": "gewinnt / hat gewonnen", "wir": "gewinnen / haben gewonnen", "ihr": "gewinnt / habt gewonnen", "sie": "gewinnen / haben gewonnen" }
+    },
+    {
+      "name": "studieren (hat studiert)",
+      "tr": "üniversite okumak [-ieren: ge- yok!]",
+      "type": "Düzenli (-ieren)",
+      "conj": { "ich": "studiere / habe studiert", "du": "studierst / hast studiert", "er": "studiert / hat studiert", "wir": "studieren / haben studiert", "ihr": "studiert / habt studiert", "sie": "studieren / haben studiert" }
+    },
+    {
+      "name": "operieren (hat operiert)",
+      "tr": "ameliyat etmek [-ieren: ge- yok!]",
+      "type": "Düzenli (-ieren)",
+      "conj": { "ich": "operiere / habe operiert", "du": "operierst / hast operiert", "er": "operiert / hat operiert", "wir": "operieren / haben operiert", "ihr": "operiert / habt operiert", "sie": "operieren / haben operiert" }
+    }
+  ],
+  "dictionary": [],
+  "flashcards": [
+    {
+      "cat": "perfekt",
+      "q": "Perfekt (Geçmiş Zaman) cümle yapısı nasıldır? Yardımcı fiil ve asıl fiil nerede durur?",
+      "a": "Özne (1) + Yardımcı Fiil 'haben' veya 'sein' (2. sırada çekimli) + ... + Partizip II (Cümlenin EN SONUNDA)",
+      "exp": "Örnek: Ich habe (2) gestern Fußball gespielt (En son). | Wir sind ins Kino gegangen."
+    },
+    {
+      "cat": "perfekt",
+      "q": "Hangi fiiller Perfekt'te 'sein' yardımcı fiili ile çekimlenir?",
+      "a": "1) Yer değiştirme/hareket bildirenler (gehen, fahren, kommen, laufen, fliegen) 2) Durum değiştirenler (aufstehen, einschlafen) 3) İstisnalar: sein (gewesen), bleiben (geblieben), passieren (passiert)",
+      "exp": "Dikkat: 'bleiben' (kalmak) hareket bildirmese de 'sein' alır: Ich bin zu Hause geblieben."
+    },
+    {
+      "cat": "perfekt",
+      "q": "Ayrılabilen fiillerde (zuhören, aufmachen, aufstehen) Partizip II nasıl yapılır?",
+      "a": "'ge-' takısı ön ek ile fiil kökünün ARASINA girer: zugehört, aufgemacht, aufgestanden",
+      "exp": "Örnek: einkaufen -> eingekauft | kaputtmachen -> kaputtgemacht."
+    },
+    {
+      "cat": "perfekt",
+      "q": "Hangi fiillerin Partizip II hâline KESİNLİKLE 'ge-' ön eki GETİRİLMEZ?",
+      "a": "1) be-, ver-, er-, zer-, ent-, emp-, ge- ile başlayan ayrılamayan fiiller (besucht, verstanden, erledigt, verloren, zerlegt, entschieden, empfohlen, gewonnen) 2) '-ieren' ile biten fiiller (studiert, operiert)",
+      "exp": "Örnek: Ich habe die Prüfung bestanden. | Er hat in Bursa studiert."
+    },
+    {
+      "cat": "perfekt",
+      "q": "Defterdeki şu fiillerin Partizip II hâlleri nelerdir: gießen, schreiben, trinken, essen, sehen?",
+      "a": "gießen -> gegossen | schreiben -> geschrieben | trinken -> getrunken | essen -> gegessen | sehen -> gesehen",
+      "exp": "Örnek: Wann hast du deine Blume gegossen? | Ich habe Pizza gegessen."
+    },
+    {
+      "cat": "zaman",
+      "q": "Zaman edatları 'von ... bis ...' ve 'ab' ne anlama gelir? Örnek veriniz.",
+      "a": "von ... bis ... = -den ... -e kadar (başlangıç ve bitiş belli) | ab = -den itibaren (başlangıç belli, bitiş açık)",
+      "exp": "Örnek: von 8 Uhr bis 12 Uhr | von Montag bis Freitag | ab heute | ab 10:00 Uhr."
+    },
+    {
+      "cat": "mevsimler",
+      "q": "4 mevsimin Almancası, ortak artikeli ve önlerinde kullanılan edat nedir?",
+      "a": "der Frühling (İlkbahar), der Sommer (Yaz), der Herbst (Sonbahar), der Winter (Kış) — Tümü 'der'dir ve 'im' (in + dem) alır!",
+      "exp": "Örnek: im Winter (kışın), im Sommer (yazın), im Frühling (ilkbaharda), im Herbst (sonbaharda)."
+    },
+    {
+      "cat": "mevsimler",
+      "q": "'Kışın kayak yapmayı severim' ve 'Yazın denizde yüzmeyi severim' cümleleri nasıl kurulur?",
+      "a": "Im Winter fahre ich gern Ski. | Im Sommer schwimme ich gern im Meer.",
+      "exp": "Zaman zarfı ('Im Winter') 1. sıraya gelirse çekimli fiil ('fahre') 2. sırada kalır ve özne ('ich') 3. sıraya geçer!"
+    },
+    {
+      "cat": "perfekt",
+      "q": "'besuchen' fiilinin iki farklı kullanımı nedir ve Partizip II hâli nasıldır?",
+      "a": "1) Bir kişiyi/şehri ziyaret etmek 2) Okul, üniversite veya kursa devam etmek -> Partizip II: besucht ('ge-' yok!)",
+      "exp": "Örnek: Ich habe meine Oma besucht. / Ich habe einen Deutschkurs besucht."
+    },
+    {
+      "cat": "perfekt",
+      "q": "'erledigen', 'zerlegen', 'entscheiden', 'empfehlen' ve 'empfangen' ne demektir?",
+      "a": "erledigen = halletmek | zerlegen = sökmek/ayırmak | entscheiden = karar vermek | empfehlen = tavsiye etmek | empfangen = karşılamak/kabul etmek",
+      "exp": "Hepsi ayrılamayan fiil olduğu için Partizip II'de 'ge-' almaz: erledigt, zerlegt, entschieden, empfohlen, empfangen."
+    }
+  ],
+  "exercises": [
+    { "sentence": "Ich _____ gestern Fußball gespielt. (Perfekt yardımcı fiil: haben / sein?)", "answer": "habe", "hint": "spielen yer değiştirme bildirmediği için 'haben'" },
+    { "sentence": "Wir _____ ins Kino gegangen. (Perfekt yardımcı fiil: haben / sein?)", "answer": "sind", "hint": "gehen hareket bildirdiği için 'sein' (wir sind)" },
+    { "sentence": "Sie _____ mit dem Auto gefahren. (Perfekt yardımcı fiil: haben / sein?)", "answer": "ist", "hint": "fahren hareket bildirdiği için 'sein' (sie ist)" },
+    { "sentence": "Ich _____ heute um 7 Uhr aufgestanden. (Perfekt yardımcı fiil)", "answer": "bin", "hint": "aufstehen durum değişikliği bildirdiği için 'sein'" },
+    { "sentence": "Er _____ am Wochenende zu Hause geblieben. (Perfekt yardımcı fiil)", "answer": "ist", "hint": "bleiben istisna olarak 'sein' alır" },
+    { "sentence": "Wann hast du deine Blume _____? (gießen -> Partizip II)", "answer": "gegossen", "hint": "gießen fiilinin düzensiz Partizip II hâli" },
+    { "sentence": "Sie hat ihr Handy _____. (kaputtmachen -> Partizip II)", "answer": "kaputtgemacht", "hint": "ayrılabilen fiil: ge- ortaya girer" },
+    { "sentence": "Can hat einen Brief _____. (schreiben -> Partizip II)", "answer": "geschrieben", "hint": "schreiben -> geschrieben ('ie' ile)" },
+    { "sentence": "Er hat viel Wasser _____. (trinken -> Partizip II)", "answer": "getrunken", "hint": "trinken -> getrunken" },
+    { "sentence": "Ich habe gestern eine Pizza _____. (essen -> Partizip II)", "answer": "gegessen", "hint": "essen -> gegessen" },
+    { "sentence": "Wir haben dem Lehrer gut _____. (zuhören -> Partizip II)", "answer": "zugehört", "hint": "ayrılabilen fiil: ge- ortaya girer" },
+    { "sentence": "Ich habe die Aufgabe nicht _____. (verstehen -> Partizip II)", "answer": "verstanden", "hint": "ver- ile başladığı için 'ge-' yok!" },
+    { "sentence": "Wir haben einen Deutschkurs _____. (besuchen -> Partizip II)", "answer": "besucht", "hint": "be- ile başladığı için 'ge-' yok!" },
+    { "sentence": "Er hat ein neues Buch _____. (bestellen -> Partizip II)", "answer": "bestellt", "hint": "be- ile başladığı için 'ge-' yok!" },
+    { "sentence": "Ich habe die Prüfung _____! (bestehen -> Partizip II)", "answer": "bestanden", "hint": "bestehen -> bestanden ('ge-' yok!)" },
+    { "sentence": "Hast du dein Handy _____? (verlieren -> Partizip II)", "answer": "verloren", "hint": "verlieren -> verloren ('ge-' yok!)" },
+    { "sentence": "Der Arzt hat den Patienten _____. (operieren -> Partizip II)", "answer": "operiert", "hint": "-ieren ile biten fiiller 'ge-' almaz" },
+    { "sentence": "Meine Schwester hat in Bursa _____. (studieren -> Partizip II)", "answer": "studiert", "hint": "-ieren ile biten fiil: studiert" },
+    { "sentence": "Der Kellner hat uns diesen Fisch _____. (empfehlen -> Partizip II)", "answer": "empfohlen", "hint": "emp- ile başladığı için 'ge-' yok!" },
+    { "sentence": "Wir haben das Spiel _____! (gewinnen -> Partizip II)", "answer": "gewonnen", "hint": "ge- ile başladığı için ikinci 'ge-' almaz" },
+    { "sentence": "Zaman edatı: Ich arbeite _____ 8 Uhr _____ 12 Uhr. (iki kelimeyi boşlukla yazın)", "answer": "von bis", "hint": "-den ... -e kadar" },
+    { "sentence": "Zaman edatı: _____ heute lerne ich jeden Tag Deutsch. (-den itibaren)", "answer": "Ab", "hint": "cümle başında -den itibaren" },
+    { "sentence": "Mevsim edatı: _____ Winter fahre ich gern Ski. (Kışın)", "answer": "Im", "hint": "mevsimlerde kullanılan edat (cümle başı)" },
+    { "sentence": "Mevsim edatı: _____ Sommer schwimme ich gern im Meer. (Yazın)", "answer": "Im", "hint": "mevsimlerde kullanılan edat (cümle başı)" },
+    { "sentence": "Mevsim edatı: _____ Frühling und _____ Herbst gehe ich gern spazieren. (iki edatı boşlukla yazın)", "answer": "Im im", "hint": "ilkbaharda ve sonbaharda" }
+  ],
+  "sentence_builders": [
+    {
+      "cat": "Perfekt (haben ile)",
+      "words": ["machen", "wir", "gestern", "Hausaufgaben", "haben"],
+      "answer": "Wir haben gestern Hausaufgaben gemacht.",
+      "alt_answers": ["Gestern haben wir Hausaufgaben gemacht."],
+      "tr": "Dün ev ödevi yaptık.",
+      "exp": "'haben' 2. sırada çekimlenir, 'machen' fiilinin Partizip II hâli ('gemacht') en sona gider."
+    },
+    {
+      "cat": "Perfekt (haben ile)",
+      "words": ["gießen", "wann", "du", "deine Blume", "haben", "?"],
+      "answer": "Wann hast du deine Blume gegossen?",
+      "alt_answers": [],
+      "tr": "Çiçeğini ne zaman suladın?",
+      "exp": "W-sorusunda 'Wann' 1. sırada, 'hast' 2. sırada, 'gegossen' en sondadır."
+    },
+    {
+      "cat": "Perfekt (haben ile)",
+      "words": ["kaputtmachen", "sie", "ihr Handy", "haben"],
+      "answer": "Sie hat ihr Handy kaputtgemacht.",
+      "alt_answers": [],
+      "tr": "O (kadın) cep telefonunu bozdu.",
+      "exp": "Ayrılabilen fiil 'kaputtmachen' -> 'kaputtgemacht' olur ('ge-' araya girer)."
+    },
+    {
+      "cat": "Perfekt (haben ile)",
+      "words": ["tanzen", "wir", "mit ihr", "auf der Party", "haben"],
+      "answer": "Wir haben auf der Party mit ihr getanzt.",
+      "alt_answers": ["Wir haben mit ihr auf der Party getanzt."],
+      "tr": "Partide onunla dans ettik.",
+      "exp": "'tanzen' düzenli fiildir -> Partizip II: 'getanzt'."
+    },
+    {
+      "cat": "Perfekt (haben ile)",
+      "words": ["schreiben", "Can", "einen Brief", "haben"],
+      "answer": "Can hat einen Brief geschrieben.",
+      "alt_answers": [],
+      "tr": "Can bir mektup yazdı.",
+      "exp": "'schreiben' düzensizdir -> Partizip II: 'geschrieben' ('ie' ile yazılır)."
+    },
+    {
+      "cat": "Perfekt (sein ile)",
+      "words": ["gehen", "wir", "am Wochenende", "ins Kino", "sein"],
+      "answer": "Wir sind am Wochenende ins Kino gegangen.",
+      "alt_answers": ["Am Wochenende sind wir ins Kino gegangen."],
+      "tr": "Hafta sonunda sinemaya gittik.",
+      "exp": "'gehen' yer değiştirme bildirdiği için yardımcı fiil 'sein' ('sind') ve 'gegangen' kullanılır."
+    },
+    {
+      "cat": "Perfekt (sein ile)",
+      "words": ["fahren", "sie", "mit dem Auto", "nach Bursa", "sein"],
+      "answer": "Sie ist mit dem Auto nach Bursa gefahren.",
+      "alt_answers": ["Mit dem Auto ist sie nach Bursa gefahren."],
+      "tr": "O (kadın) arabayla Bursa'ya gitti.",
+      "exp": "'fahren' hareket bildirdiği için 'ist ... gefahren' şeklinde kurulur."
+    },
+    {
+      "cat": "Perfekt (sein ile)",
+      "words": ["aufstehen", "ich", "heute", "um 6 Uhr", "sein"],
+      "answer": "Ich bin heute um 6 Uhr aufgestanden.",
+      "alt_answers": ["Heute bin ich um 6 Uhr aufgestanden."],
+      "tr": "Bugün saat 6'da kalktım.",
+      "exp": "'aufstehen' durum değişikliği bildirdiği için 'bin ... aufgestanden' olur."
+    },
+    {
+      "cat": "Perfekt (sein ile)",
+      "words": ["bleiben", "mein Bruder", "gestern", "zu Hause", "sein"],
+      "answer": "Mein Bruder ist gestern zu Hause geblieben.",
+      "alt_answers": ["Gestern ist mein Bruder zu Hause geblieben."],
+      "tr": "Erkek kardeşim dün evde kaldı.",
+      "exp": "'bleiben' istisna olarak 'sein' yardımcı fiilini alır: 'ist ... geblieben'."
+    },
+    {
+      "cat": "Perfekt (ge- Almayan Fiiller)",
+      "words": ["besuchen", "ich", "einen Deutschkurs", "haben"],
+      "answer": "Ich habe einen Deutschkurs besucht.",
+      "alt_answers": [],
+      "tr": "Bir Almanca kursuna gittim (devam ettim).",
+      "exp": "'besuchen' be- ile başladığı için 'ge-' almaz -> 'besucht'."
+    },
+    {
+      "cat": "Perfekt (ge- Almayan Fiiller)",
+      "words": ["bestehen", "du", "die Prüfung", "haben", "?"],
+      "answer": "Hast du die Prüfung bestanden?",
+      "alt_answers": [],
+      "tr": "Sınavı geçtin mi?",
+      "exp": "'bestehen' -> 'bestanden' ('ge-' gelmez)."
+    },
+    {
+      "cat": "Perfekt (ge- Almayan Fiiller)",
+      "words": ["studieren", "er", "in Istanbul", "Informatik", "haben"],
+      "answer": "Er hat in Istanbul Informatik studiert.",
+      "alt_answers": ["In Istanbul hat er Informatik studiert."],
+      "tr": "O İstanbul'da bilgisayar bilimleri okudu.",
+      "exp": "'-ieren' ile biten fiiller ('studieren') Partizip II'de 'ge-' almaz -> 'studiert'."
+    },
+    {
+      "cat": "Temporale Präpositionen & Mevsimler",
+      "words": ["arbeiten", "ich", "von Montag", "bis Freitag"],
+      "answer": "Ich arbeite von Montag bis Freitag.",
+      "alt_answers": ["Von Montag bis Freitag arbeite ich."],
+      "tr": "Pazartesi'den Cuma'ya kadar çalışıyorum.",
+      "exp": "'von ... bis ...' kalıbı başlangıç ve bitiş zamanını belirtir."
+    },
+    {
+      "cat": "Temporale Präpositionen & Mevsimler",
+      "words": ["beginnen", "der Kurs", "ab 10:00 Uhr", "morgen"],
+      "answer": "Der Kurs beginnt morgen ab 10:00 Uhr.",
+      "alt_answers": ["Morgen beginnt der Kurs ab 10:00 Uhr."],
+      "tr": "Kurs yarın saat 10:00'dan itibaren başlıyor.",
+      "exp": "'ab' edatı '-den itibaren' anlamı katar."
+    },
+    {
+      "cat": "Temporale Präpositionen & Mevsimler",
+      "words": ["Ski fahren", "im Winter", "ich", "gern"],
+      "answer": "Im Winter fahre ich gern Ski.",
+      "alt_answers": ["Ich fahre im Winter gern Ski."],
+      "tr": "Kışın kayak yapmayı severim.",
+      "exp": "'Im Winter' 1. sıraya gelirse çekimli fiil ('fahre') 2. sırada, özne ('ich') 3. sırada olur."
+    },
+    {
+      "cat": "Temporale Präpositionen & Mevsimler",
+      "words": ["schwimmen", "im Sommer", "wir", "gern", "im Meer"],
+      "answer": "Im Sommer schwimmen wir gern im Meer.",
+      "alt_answers": ["Wir schwimmen im Sommer gern im Meer."],
+      "tr": "Yazın denizde yüzmeyi severiz.",
+      "exp": "Mevsimlerde 'im' (im Sommer) kullanılır."
+    },
+    {
+      "cat": "Temporale Präpositionen & Mevsimler",
+      "words": ["spazieren gehen", "im Frühling", "meine Mutter", "gern"],
+      "answer": "Im Frühling geht meine Mutter gern spazieren.",
+      "alt_answers": ["Meine Mutter geht im Frühling gern spazieren."],
+      "tr": "Annem ilkbaharda yürüyüşe çıkmayı sever.",
+      "exp": "'spazieren gehen' ayrılabilen yapıdır: 'geht' 2. sırada, 'spazieren' en sondadır."
+    },
+    {
+      "cat": "Temporale Präpositionen & Mevsimler",
+      "words": ["lesen", "im Herbst", "ich", "gern", "Bücher"],
+      "answer": "Im Herbst lese ich gern Bücher.",
+      "alt_answers": ["Ich lese im Herbst gern Bücher."],
+      "tr": "Sonbaharda kitap okumayı severim.",
+      "exp": "'Im Herbst' 1. sırada olduğunda 'lese' 2. sıraya gelir."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Aşağıdaki fiillerden hangisi Perfekt (Geçmiş Zaman) yapısında 'sein' yardımcı fiili ile ÇEKİMLENİR?",
+      "options": ["schlafen", "lesen", "bleiben", "trinken"],
+      "correct": "bleiben",
+      "cat": "Perfekt (haben / sein)",
+      "exp": "'bleiben' (geblieben) ve 'sein' (gewesen) hareket bildirmeseler bile istisna olarak 'sein' yardımcı fiili ile çekimlenir."
+    },
+    {
+      "q": "\"Wir _____ am Wochenende ins Kino _____. \" (gehen) cümlesi nasıl doğru tamamlanır?",
+      "options": [
+        "haben / gegangen",
+        "sind / gegangen",
+        "sind / gegangt",
+        "haben / geht"
+      ],
+      "correct": "sind / gegangen",
+      "cat": "Perfekt (haben / sein)",
+      "exp": "'gehen' yer değiştirme bildirdiği için yardımcı fiil 'sein' ('sind') + Partizip II ('gegangen') kullanılır."
+    },
+    {
+      "q": "\"Sie _____ mit dem Auto nach Berlin _____. \" (fahren) boşluklarına hangisi gelmelidir?",
+      "options": [
+        "hat / gefahren",
+        "ist / gefahrt",
+        "ist / gefahren",
+        "sind / gefahren"
+      ],
+      "correct": "ist / gefahren",
+      "cat": "Perfekt (haben / sein)",
+      "exp": "'fahren' hareket bildirdiği için tekil 'sie' ile 'ist ... gefahren' şeklinde kurulur."
+    },
+    {
+      "q": "\"Ich _____ heute Morgen um 6 Uhr _____. \" (aufstehen) cümlesi nasıl doğru tamamlanır?",
+      "options": [
+        "habe / aufgestanden",
+        "bin / aufgestanden",
+        "bin / geaufstanden",
+        "habe / aufgesteht"
+      ],
+      "correct": "bin / aufgestanden",
+      "cat": "Perfekt (haben / sein)",
+      "exp": "'aufstehen' durum değişikliği bildirdiği için 'sein' ('bin') alır ve ayrılabilen fiil olduğu için 'ge-' ortaya girer: 'aufgestanden'."
+    },
+    {
+      "q": "Aşağıdaki fiillerin Partizip II hâllerinden hangisi DOĞRU yazılmıştır?",
+      "options": [
+        "schreiben -> geschreiben",
+        "gießen -> gegossen",
+        "trinken -> getrinkt",
+        "essen -> geesst"
+      ],
+      "correct": "gießen -> gegossen",
+      "cat": "Partizip II Kuralları",
+      "exp": "Doğru hâller: schreiben -> geschrieben, gießen -> gegossen, trinken -> getrunken, essen -> gegessen."
+    },
+    {
+      "q": "\"Sie hat ihr Handy _____. \" (kaputtmachen - bozmak) boşluğuna hangi kelime gelir?",
+      "options": [
+        "gekaputtmacht",
+        "kaputtgemacht",
+        "kaputtmachen",
+        "kaputtgemachen"
+      ],
+      "correct": "kaputtgemacht",
+      "cat": "Partizip II Kuralları",
+      "exp": "Ayrılabilen fiillerde 'ge-' ön ek ile kök arasına girer: kaputt + ge + macht = kaputtgemacht."
+    },
+    {
+      "q": "Aşağıdaki fiillerden hangisinin Partizip II hâline KESİNLİKLE 'ge-' ön eki GETİRİLMEZ?",
+      "options": ["machen", "fragen", "verstehen", "malen"],
+      "correct": "verstehen",
+      "cat": "Partizip II Kuralları",
+      "exp": "ver-, be-, er-, zer-, ent-, emp-, ge- ön ekleriyle başlayan ayrılamayan fiiller 'ge-' almaz: verstehen -> verstanden."
+    },
+    {
+      "q": "'bestellen', 'erledigen', 'verlieren' ve 'studieren' fiillerinin Partizip II hâlleri sırasıyla hangileridir?",
+      "options": [
+        "gebestellt / geerledigt / geverloren / gestudiert",
+        "bestellt / erledigt / verloren / studiert",
+        "bestellen / erledigen / verlieren / studieren",
+        "bestellt / erledigt / verliert / studiert"
+      ],
+      "correct": "bestellt / erledigt / verloren / studiert",
+      "cat": "Partizip II Kuralları",
+      "exp": "Ayrılamayan ön ekli (be-, er-, ver-) ve '-ieren' ile biten fiiller 'ge-' almaz."
+    },
+    {
+      "q": "'empfehlen', 'entscheiden' ve 'gewinnen' fiillerinin Partizip II hâlleri hangisidir?",
+      "options": [
+        "empfohlen / entschieden / gewonnen",
+        "geempfohlen / geentschieden / gegewonnen",
+        "empfehlt / entscheidet / gewinnt",
+        "empfohlen / entschiedet / gewonnt"
+      ],
+      "correct": "empfohlen / entschieden / gewonnen",
+      "cat": "Partizip II Kuralları",
+      "exp": "emp-, ent- ve ge- ile başlayan ayrılamayan fiillerin düzensiz Partizip II hâlleri: empfohlen, entschieden, gewonnen."
+    },
+    {
+      "q": "\"Ich habe einen Deutschkurs _____. \" cümlesindeki 'besuchen' fiili bu bağlamda ne anlama gelir?",
+      "options": [
+        "Kurs satın almak",
+        "Kursa gitmek / eğitim amaçlı devam etmek",
+        "Kursu iptal etmek",
+        "Kursu kaybetmek"
+      ],
+      "correct": "Kursa gitmek / eğitim amaçlı devam etmek",
+      "cat": "Kelime & Anlam",
+      "exp": "'besuchen' hem ziyaret etmek hem de okul, üniversite veya kursa devam etmek anlamında kullanılır."
+    },
+    {
+      "q": "Defter notlarındaki 'erledigen', 'zerlegen' ve 'entscheiden' fiillerinin anlamları sırasıyla nelerdir?",
+      "options": [
+        "kaybetmek / kazanmak / tavsiye etmek",
+        "halletmek / sökmek-ayırmak / karar vermek",
+        "sulamak / boyamak / hediye etmek",
+        "dinlemek / anlamak / sipariş vermek"
+      ],
+      "correct": "halletmek / sökmek-ayırmak / karar vermek",
+      "cat": "Kelime & Anlam",
+      "exp": "erledigen = halletmek, zerlegen = sökmek/ayırmak, entscheiden = karar vermek."
+    },
+    {
+      "q": "\"Ich habe am Samstag Unterricht _____ 9 Uhr _____ 13 Uhr.\" boşluklarına sırasıyla hangi zaman edatları gelir?",
+      "options": ["ab / bis", "von / bis", "im / am", "um / ab"],
+      "correct": "von / bis",
+      "cat": "Temporale Präpositionen",
+      "exp": "Başlangıcı ve bitişi belli zaman aralıklarında 'von ... bis ...' (-den ... -e kadar) kullanılır."
+    },
+    {
+      "q": "\"_____ heute lerne ich jeden Tag neue Wörter.\" (-den itibaren) cümlesinin başına hangi edat gelmelidir?",
+      "options": ["Von", "Bis", "Ab", "Im"],
+      "correct": "Ab",
+      "cat": "Temporale Präpositionen",
+      "exp": "'Ab heute' = Bugünden itibaren ('ab' başlangıç noktasını belirtir)."
+    },
+    {
+      "q": "Aşağıdaki mevsim ve edat kullanımlarından hangisi DOĞRUDUR?",
+      "options": [
+        "am Winter / am Sommer",
+        "im Frühling / im Herbst",
+        "in der Winter / in der Sommer",
+        "um Frühling / um Herbst"
+      ],
+      "correct": "im Frühling / im Herbst",
+      "cat": "Mevsimler & Aylar",
+      "exp": "Tüm mevsimlerin artikeli 'der'dir ve önünde 'in + dem = im' kullanılır: im Frühling, im Sommer, im Herbst, im Winter."
+    },
+    {
+      "q": "\"_____ Winter _____ ich gern Ski.\" cümlesi Almanca söz dizimine göre nasıl doğru tamamlanır?",
+      "options": [
+        "Am / fahre",
+        "Im / fahre",
+        "Im / fährt",
+        "In / fahren"
+      ],
+      "correct": "Im / fahre",
+      "cat": "Mevsimler & Aylar",
+      "exp": "Zaman zarfı 'Im Winter' 1. sıraya geldiğinde çekimli fiil ('fahre') 2. sırada yer alır: Im Winter fahre ich gern Ski."
+    }
+  ]
+}
